@@ -1,0 +1,6 @@
+{
+  "expected_ip": "192.0.2.25",
+  "payment_ip": "198.51.100.15",
+  "entry": "Example Entry",
+  "static_port": 1081
+}
